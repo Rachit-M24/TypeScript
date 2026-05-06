@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "init": "^0.1.2"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "start" : "node dist/task-manager.js",
+    "dev": "npx tsc"
+  }
+}
